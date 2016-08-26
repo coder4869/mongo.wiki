@@ -14,13 +14,13 @@ This page shows how to build the basic MongoDB environment as well as come confi
     “$ echo ${PATH} ” or “$ mongo”
 ```
 
-## 2.make db and log setting
+## 2.Set db and log location
 ```
     create dir db：$ mkdir -p /usr/local/mongodb3.2.6/data/db
     create dir log：$ mkdir /usr/local/mongodb3.2.6/log
     create file mongodb.log：$ touch /usr/local/mongodb3.2.6/log/mongodb.log
 ```
-## 3.make mongodb start config
+## 3.mongodb start config
     $ touch /usr/local/mongodb3.2.6/mongodb.conf
 ```
 set content of mongodb.conf as:
@@ -30,17 +30,15 @@ set content of mongodb.conf as:
     fork = true 
     oplogSize=2048 #similar to mysql’s log scroll，unit is MB
 ```
-## 4.run mongodb
-    $mongod -f /usr/local/mongodb3.2.6/mongodb.conf
-
-## 5.create db and user
+## 4.run & use mongodb
 ```
+  run mongodb : $mongod -f /usr/local/mongodb3.2.6/mongodb.conf
   link mongodb : $ mongo 127.0.0.1:10001
   create db : > use goweb_test
   create user : > db.createUser({"user":"goweb_test", "pwd":"goweb_test", roles:[]})
 ```
 
-## 6. change maxConns (for example 3000)
+## 5. change maxConns (for example 3000)
 ```
 Mac OS : 
     Step 1. adding "maxConns=3000" to file 'mongodb.conf'
