@@ -1,3 +1,5 @@
 Welcome to the mongo wiki!
 
-1. [Mongo Usage Errors (Mac OS)](https://github.com/coder4869/mongo/wiki/Mongo-Usage-Errors-(Mac-OS))
+1. [Mongo Usage](https://github.com/coder4869/mongo/wiki/Mngo-Usage)
+
+2. [Mongo Usage Errors (Mac OS)](https://github.com/coder4869/mongo/wiki/Mongo-Usage-Errors-(Mac-OS))
