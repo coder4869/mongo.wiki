@@ -1,4 +1,4 @@
-This page shows how to build the basic MongoDB environment as well as come configure. 
+This page shows how to build the basic MongoDB environment as well as some configure. 
 
 ## 1. MongoDB Install
 ```
