@@ -45,4 +45,16 @@ Mac OS :
     Step 2. running cmd "$ ulimit -n 4000 && mongod" (the number in cmd must over than number in step1, here 4000 > 3000)
     Step 3. restart mongodb, link it and use cmd "db.serverStatus().connections;" review result (following 3000=156+2844):
             { "current" : 156, "available" : 2844, "totalCreated" : NumberLong(582) }
+Notice: if you use a number in step2 (like 3001), which very close to number in step1, the config maybe not active.
+```
+
+## 6. master-slave
+```
+master: adding following content to file "mongodb.conf"
+    master=true
+slave: adding following content to file "mongodb.conf"
+    slave=true  
+    source=127.0.0.1:10001  #set master server
+    slavedelay=10  #time differ for delaying copy from master, backup once for each 10s
+    autoresync=true  #if data not latest, send sync request to master server
 ```
