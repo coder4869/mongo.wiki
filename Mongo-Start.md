@@ -1,4 +1,7 @@
 This page shows how to build the basic MongoDB environment as well as some configure. 
+```
+[1-4] refer to https://github.com/coder4869/mongo/blob/master/mongo_install.sh
+```
 
 ## 1. MongoDB Install
 ```
